@@ -507,6 +507,24 @@
             "output": 16384
           }
         },
+        "desktop2.gemma4-26b-a4b-qat-uncensored-hauhaucs-balanced-q4_k_m": {
+          "name": "desktop2.gemma4-26b-a4b-qat-uncensored-hauhaucs-balanced-q4_k_m",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
         "desktop2.heartmula": {
           "name": "desktop2.heartmula",
           "tool_call": true,
