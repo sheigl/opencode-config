@@ -9,24 +9,6 @@
         "apiKey": "{env:LITELLM_API_KEY}"
       },
       "models": {
-        "clyde": {
-          "name": "clyde",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 98304,
-            "input": 81920,
-            "output": 16384
-          }
-        },
         "desktop.comfyui_auto": {
           "name": "desktop.comfyui_auto",
           "tool_call": true,
