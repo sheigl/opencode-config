@@ -58,6 +58,23 @@
             "output": 16384
           }
         },
+        "desktop.glm-5.3-flash:Maya-L-IQ3_S": {
+          "name": "desktop.glm-5.3-flash:Maya-L-IQ3_S",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
         "desktop.lfm2.5-vl": {
           "name": "desktop.lfm2.5-vl",
           "tool_call": true,
@@ -1238,12 +1255,14 @@
       "memory-vault-read": {
         "type": "remote",
         "url": "http://server.tailc63ae8.ts.net:8766/mcp",
-        "oauth": false
+        "oauth": false,
+        "disabled": true
       },
       "memory-vault-write": {
         "type": "remote",
         "url": "http://server.tailc63ae8.ts.net:8767/mcp",
-        "oauth": false
+        "oauth": false,
+        "disabled": true
       }
     }
   },
