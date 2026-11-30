@@ -910,8 +910,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 196608,
+            "input": 180224,
             "output": 16384
           }
         },
@@ -1396,8 +1396,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 196608,
+            "input": 180224,
             "output": 16384
           }
         },
