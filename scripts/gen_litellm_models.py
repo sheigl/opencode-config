@@ -72,6 +72,19 @@ def http_json(url: str, api_key: str | None) -> dict | list:
         return json.loads(resp.read().decode("utf-8"))
 
 
+def is_embedding_item(item: dict) -> bool:
+    """True for a served id that is an embedding/rerank endpoint, not chat.
+
+    llama-swap flags catch the per-machine entries, but the gateway can also
+    serve embeddings-only groups and agents, which have no llama-swap entry;
+    those used to land in the chat catalog with input 1.
+    """
+    caps = {str(c).lower() for c in (item.get("capabilities") or [])}
+    if not caps:
+        return False
+    return "chat" not in caps and bool(caps & {"embeddings", "rerank"})
+
+
 def fetch_litellm_models(server: str, api_key: str) -> tuple[list[str], dict, set[str]]:
     base = server.rstrip("/")
     try:
@@ -85,6 +98,8 @@ def fetch_litellm_models(server: str, api_key: str) -> tuple[list[str], dict, se
 
     ids = []
     for item in listed.get("data", []):
+        if isinstance(item, dict) and is_embedding_item(item):
+            continue
         mid = item.get("id") if isinstance(item, dict) else item
         if mid and str(mid) not in ids:
             ids.append(str(mid))

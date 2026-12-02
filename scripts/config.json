@@ -26,5 +26,9 @@
     },
     "buffer": "8%"
   },
-  "overrides": {}
+  "overrides": {
+    "server.qwen3.5-4b": {
+      "output": 8192
+    }
+  }
 }
