@@ -582,6 +582,24 @@
             }
           }
         },
+        "desktop.qwen3.8-flash-next:IQ3_S-2gpu": {
+          "name": "desktop.qwen3.8-flash-next:IQ3_S-2gpu",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.qwen3.8-flash-next:Q5_K_L-swift": {
           "name": "desktop.qwen3.8-flash-next:Q5_K_L-swift",
           "tool_call": true,
