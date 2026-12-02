@@ -1414,8 +1414,8 @@
             ]
           },
           "limit": {
-            "context": 200000,
-            "input": 183616,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
@@ -1439,6 +1439,63 @@
         "server.d1-3b": {
           "name": "server.d1-3b",
           "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "server.gemma-4-26b-a4b": {
+          "name": "server.gemma-4-26b-a4b",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "server.gemma-4-26b-a4b:Q4_K_M": {
+          "name": "server.gemma-4-26b-a4b:Q4_K_M",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "server.gemma-4:26b": {
+          "name": "server.gemma-4:26b",
+          "tool_call": true,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1508,7 +1565,6 @@
         "server.qwen3.5-4b": {
           "name": "server.qwen3.5-4b",
           "tool_call": true,
-          "reasoning": false,
           "modalities": {
             "input": [
               "text"
@@ -1518,9 +1574,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 16384,
+            "input": 8192,
+            "output": 8192
           }
         },
         "server.qwen3.5-9b": {
