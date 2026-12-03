@@ -915,24 +915,6 @@
             "output": 16384
           }
         },
-        "desktop2.inkling-2-mini-prime-q4_k_m": {
-          "name": "desktop2.inkling-2-mini-prime-q4_k_m",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 196608,
-            "input": 180224,
-            "output": 16384
-          }
-        },
         "desktop2.lfm2.5-vl-3b": {
           "name": "desktop2.lfm2.5-vl-3b",
           "tool_call": true,
@@ -1051,6 +1033,24 @@
             "xhigh": {
               "reasoningEffort": "xhigh"
             }
+          }
+        },
+        "desktop2.swift-inkling-2-mini-q5_k_m": {
+          "name": "desktop2.swift-inkling-2-mini-q5_k_m",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 196608,
+            "input": 180224,
+            "output": 16384
           }
         },
         "desktop2.yue2-q8": {
@@ -1414,8 +1414,8 @@
             ]
           },
           "limit": {
-            "context": 196608,
-            "input": 180224,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
