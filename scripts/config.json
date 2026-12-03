@@ -27,7 +27,7 @@
     "buffer": "8%"
   },
   "overrides": {
-    "server.qwen3.5-4b": {
+    "desktop2.qwen3.5-4b": {
       "output": 8192
     }
   }
