@@ -1429,6 +1429,60 @@
             }
           }
         },
+        "desktop2.qwen4": {
+          "name": "desktop2.qwen4",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b": {
+          "name": "desktop2.qwen4-35b-a3b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q4_k_xl": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q4_k_xl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
         "desktop2.sheetsage2": {
           "name": "desktop2.sheetsage2",
           "tool_call": true,
