@@ -674,6 +674,60 @@
             "output": 16384
           }
         },
+        "desktop.qwen4-35b-a3b:Q4_K_XL-3b580": {
+          "name": "desktop.qwen4-35b-a3b:Q4_K_XL-3b580",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2": {
+          "name": "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
         "desktop.qwen4-35b-a3b:Q6_K_XL": {
           "name": "desktop.qwen4-35b-a3b:Q6_K_XL",
           "tool_call": true,
@@ -688,9 +742,133 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
+          }
+        },
+        "desktop.qwen4-35b-a3b:Q6_K_XL-b65": {
+          "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
+        "desktop.qwen4-35b-a3b:Q6_K_XL-b70": {
+          "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
+        "desktop.qwen4-q4-3b580": {
+          "name": "desktop.qwen4-q4-3b580",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.qwen4-q4-b580x2": {
+          "name": "desktop.qwen4-q4-b580x2",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
           }
         },
         "desktop.qwen4-q6": {
@@ -707,9 +885,79 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
+          }
+        },
+        "desktop.qwen4-q6-b65": {
+          "name": "desktop.qwen4-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
+        "desktop.qwen4-q6-b70": {
+          "name": "desktop.qwen4-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
           }
         },
         "desktop.swift-1.5-qwen3.8-27b:Q4_K_M-3b580": {
@@ -922,7 +1170,6 @@
         "desktop2.fara1.5": {
           "name": "desktop2.fara1.5",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -941,45 +1188,30 @@
         "desktop2.fara1.5-9b": {
           "name": "desktop2.fara1.5-9b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 131072,
-            "input": 114688,
-            "output": 16384
           }
         },
         "desktop2.fara1.5-dflash": {
           "name": "desktop2.fara1.5-dflash",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 65536,
-            "input": 49152,
-            "output": 16384
           }
         },
         "desktop2.fara1.5:dflash": {
           "name": "desktop2.fara1.5:dflash",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -998,26 +1230,18 @@
         "desktop2.gemma-4-12b": {
           "name": "desktop2.gemma-4-12b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
           }
         },
         "desktop2.gemma-4-12b:q5": {
           "name": "desktop2.gemma-4-12b:q5",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1036,7 +1260,6 @@
         "desktop2.gemma-4-26b-a4b": {
           "name": "desktop2.gemma-4-26b-a4b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1073,7 +1296,6 @@
         "desktop2.gemma-4-26b-a4b:Q4_K_M": {
           "name": "desktop2.gemma-4-26b-a4b:Q4_K_M",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1110,26 +1332,18 @@
         "desktop2.gemma-4:12b": {
           "name": "desktop2.gemma-4:12b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
           }
         },
         "desktop2.gemma-4:26b": {
           "name": "desktop2.gemma-4:26b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1268,17 +1482,11 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
           }
         },
         "desktop2.lfm2.5-vl": {
@@ -1286,17 +1494,11 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text",
-              "image"
+              "text"
             ],
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
           }
         },
         "desktop2.lfm2.5-vl-3b": {
@@ -1366,7 +1568,6 @@
         "desktop2.qwen3.8-27b": {
           "name": "desktop2.qwen3.8-27b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1380,26 +1581,11 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop2.qwen3.8-27b:UD-Q4_K_XL": {
           "name": "desktop2.qwen3.8-27b:UD-Q4_K_XL",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1413,20 +1599,6 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop2.qwen4": {
@@ -1510,7 +1682,6 @@
         "desktop2.swift-1.5-qwen3.8-27b": {
           "name": "desktop2.swift-1.5-qwen3.8-27b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1524,26 +1695,11 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop2.swift-1.5-qwen3.8-27b:Q4_K_XL": {
           "name": "desktop2.swift-1.5-qwen3.8-27b:Q4_K_XL",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -1557,20 +1713,6 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop2.swift-inkling": {
