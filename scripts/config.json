@@ -29,6 +29,9 @@
   "overrides": {
     "desktop2.qwen3.5-4b": {
       "output": 8192
+    },
+    "desktop2.d1-3b": {
+      "output": 8192
     }
   }
 }
