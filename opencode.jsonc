@@ -297,6 +297,18 @@
             "output": 16384
           }
         },
+        "desktop.ace-step": {
+          "name": "desktop.ace-step",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "desktop.comfyui_auto": {
           "name": "desktop.comfyui_auto",
           "tool_call": true,
@@ -326,6 +338,18 @@
             "context": 200000,
             "input": 183616,
             "output": 16384
+          }
+        },
+        "desktop.heartmula": {
+          "name": "desktop.heartmula",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
           }
         },
         "desktop.inkling": {
@@ -420,6 +444,18 @@
             "context": 32768,
             "input": 16384,
             "output": 16384
+          }
+        },
+        "desktop.minimax-music3": {
+          "name": "desktop.minimax-music3",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
           }
         },
         "desktop.muse-q8": {
@@ -546,6 +582,24 @@
             "xhigh": {
               "reasoningEffort": "xhigh"
             }
+          }
+        },
+        "desktop.qwen3.8-flash-next:IQ3_S-4gpu": {
+          "name": "desktop.qwen3.8-flash-next:IQ3_S-4gpu",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
           }
         },
         "desktop.qwen4-35b-a3b:Q4_K_XL-3b580": {
@@ -838,6 +892,30 @@
             }
           }
         },
+        "desktop.sheetsage2": {
+          "name": "desktop.sheetsage2",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
+        "desktop.stable-audio": {
+          "name": "desktop.stable-audio",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "desktop.swift-1.5-qwen3.8-27b:Q4_K_M-3b580": {
           "name": "desktop.swift-1.5-qwen3.8-27b:Q4_K_M-3b580",
           "tool_call": true,
@@ -1003,6 +1081,30 @@
             }
           }
         },
+        "desktop.yue2-bf16": {
+          "name": "desktop.yue2-bf16",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
+        "desktop.yue2-q8": {
+          "name": "desktop.yue2-q8",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "desktop2.ace-step": {
           "name": "desktop2.ace-step",
           "tool_call": true,
@@ -1040,9 +1142,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 16384,
+            "input": 8192,
+            "output": 8192
           }
         },
         "desktop2.fara1.5": {
@@ -1307,6 +1409,40 @@
             "output": 16384
           }
         },
+        "desktop2.gemma4-pii": {
+          "name": "desktop2.gemma4-pii",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop2.gemma4-pii-q5": {
+          "name": "desktop2.gemma4-pii-q5",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
         "desktop2.granite-4.1-3b": {
           "name": "desktop2.granite-4.1-3b",
           "tool_call": true,
@@ -1455,8 +1591,76 @@
             ]
           }
         },
-        "desktop2.qwen3-4b": {
-          "name": "desktop2.qwen3-4b",
+        "desktop2.pii-systemone": {
+          "name": "desktop2.pii-systemone",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop2.pii-systemone-gemma4:e2b": {
+          "name": "desktop2.pii-systemone-gemma4:e2b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop2.pii-systemone-gemma4:e2b-q8": {
+          "name": "desktop2.pii-systemone-gemma4:e2b-q8",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop2.pii-systemone-q5": {
+          "name": "desktop2.pii-systemone-q5",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop2.pii-systemone-q8": {
+          "name": "desktop2.pii-systemone-q8",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -1800,7 +2004,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -2144,8 +2349,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
