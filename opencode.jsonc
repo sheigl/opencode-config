@@ -2336,8 +2336,8 @@
             "output": 16384
           }
         },
-        "qwen": {
-          "name": "qwen",
+        "qwen3.8-flash-next": {
+          "name": "qwen3.8-flash-next",
           "tool_call": true,
           "modalities": {
             "input": [
