@@ -2331,8 +2331,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
