@@ -468,6 +468,41 @@
             }
           }
         },
+        "desktop.qwen4-35b-a3b:Q6_K_XL-b580x2": {
+          "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b580x2",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
         "desktop.qwen4-35b-a3b:Q6_K_XL-b65": {
           "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b65",
           "tool_call": true,
@@ -548,6 +583,41 @@
             "input": [
               "text",
               "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
+        "desktop.qwen4-q6-b580x2": {
+          "name": "desktop.qwen4-q6-b580x2",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
             ],
             "output": [
               "text"
@@ -2133,15 +2203,16 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
             ]
           },
           "limit": {
-            "context": 163840,
-            "input": 147456,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
