@@ -584,6 +584,24 @@
             }
           }
         },
+        "desktop.qwen3.8-flash-next:IQ3_S-3b580": {
+          "name": "desktop.qwen3.8-flash-next:IQ3_S-3b580",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
         "desktop.qwen3.8-flash-next:IQ3_S-4gpu": {
           "name": "desktop.qwen3.8-flash-next:IQ3_S-4gpu",
           "tool_call": true,
@@ -1772,8 +1790,8 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -1790,8 +1808,8 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -1808,8 +1826,8 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2313,8 +2331,8 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2349,8 +2367,8 @@
             ]
           },
           "limit": {
-            "context": 131072,
-            "input": 114688,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
