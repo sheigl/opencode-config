@@ -1813,8 +1813,62 @@
             "output": 16384
           }
         },
+        "desktop2.qwen4-35b-a3b-q6": {
+          "name": "desktop2.qwen4-35b-a3b-q6",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.qwen4-35b-a3b-ud-q4_k_xl": {
           "name": "desktop2.qwen4-35b-a3b-ud-q4_k_xl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-q6": {
+          "name": "desktop2.qwen4-q6",
           "tool_call": true,
           "modalities": {
             "input": [
