@@ -12,6 +12,9 @@
       "server.tailc63ae8.ts.net": {
         "ssh": "server.tailc63ae8.ts.net",
         "config": "~/.config/llama-swap/config.yaml"
+      },
+      "henryarchlinux.tailc63ae8.ts.net": {
+        "ssh": "henry@henryarchlinux.tailc63ae8.ts.net"
       }
     }
   },
