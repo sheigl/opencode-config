@@ -465,6 +465,42 @@
             "output": 16384
           }
         },
+        "desktop.qwen4-35b-a3b-unbound:Q6_K-b70": {
+          "name": "desktop.qwen4-35b-a3b-unbound:Q6_K-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
         "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2": {
           "name": "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2",
           "tool_call": true,
@@ -719,6 +755,42 @@
         },
         "desktop.qwen4-q6-b70": {
           "name": "desktop.qwen4-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "off": {
+              "reasoningEffort": "off"
+            }
+          }
+        },
+        "desktop.qwen4-unbound-q6-b70": {
+          "name": "desktop.qwen4-unbound-q6-b70",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
