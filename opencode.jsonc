@@ -350,24 +350,6 @@
             ]
           }
         },
-        "desktop.liquid-d1:3b": {
-          "name": "desktop.liquid-d1:3b",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
-          }
-        },
         "desktop.minimax-music3": {
           "name": "desktop.minimax-music3",
           "tool_call": true,
@@ -414,39 +396,6 @@
             "output": 16384
           }
         },
-        "desktop.qwen3.8-27b:UD-Q6_K_L": {
-          "name": "desktop.qwen3.8-27b:UD-Q6_K_L",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 393216,
-            "input": 376832,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
-          }
-        },
         "desktop.qwen3.8-flash-next:IQ3_S-b65-2b580": {
           "name": "desktop.qwen3.8-flash-next:IQ3_S-b65-2b580",
           "tool_call": true,
@@ -467,78 +416,6 @@
         },
         "desktop.qwen4-35b-a3b-unbound:Q6_K-b70": {
           "name": "desktop.qwen4-35b-a3b-unbound:Q6_K-b70",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 262144,
-            "input": 245760,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "low"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "off": {
-              "reasoningEffort": "off"
-            }
-          }
-        },
-        "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2": {
-          "name": "desktop.qwen4-35b-a3b:Q4_K_XL-b580x2",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 262144,
-            "input": 245760,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "low"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "off": {
-              "reasoningEffort": "off"
-            }
-          }
-        },
-        "desktop.qwen4-35b-a3b:Q6_K_XL-b580x2": {
-          "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b580x2",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -611,78 +488,6 @@
         },
         "desktop.qwen4-35b-a3b:Q6_K_XL-b70": {
           "name": "desktop.qwen4-35b-a3b:Q6_K_XL-b70",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 262144,
-            "input": 245760,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "low"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "off": {
-              "reasoningEffort": "off"
-            }
-          }
-        },
-        "desktop.qwen4-q4-b580x2": {
-          "name": "desktop.qwen4-q4-b580x2",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 262144,
-            "input": 245760,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "low"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "off": {
-              "reasoningEffort": "off"
-            }
-          }
-        },
-        "desktop.qwen4-q6-b580x2": {
-          "name": "desktop.qwen4-q6-b580x2",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -847,39 +652,6 @@
             "output": [
               "text"
             ]
-          }
-        },
-        "desktop.swift-1.5-qwen3.8-27b:Q4_K_M-2b580": {
-          "name": "desktop.swift-1.5-qwen3.8-27b:Q4_K_M-2b580",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop.swift1.5-qwen3.8-27b-q4-1": {
@@ -2436,16 +2208,6 @@
   "disabled_providers": [],
   "instructions": [
     "uv_python.md"
-  ],
-  "plugin": [
-    [
-      "opencode-auto-resume",
-      {
-        "chunkTimeoutMs": 45000,
-        "gracePeriosMs": 3000,
-        "maxRetries": 3
-      }
-    ]
   ],
   "mcp": {
     "chrome-devtools": {
