@@ -450,6 +450,24 @@
             "output": 16384
           }
         },
+        "desktop.qwen3.8-flash-next:Q5_K_L-swift-b70": {
+          "name": "desktop.qwen3.8-flash-next:Q5_K_L-swift-b70",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
         "desktop.qwen3.8-flash-next:UD-Q6_K_XL-2gpu": {
           "name": "desktop.qwen3.8-flash-next:UD-Q6_K_XL-2gpu",
           "tool_call": true,
