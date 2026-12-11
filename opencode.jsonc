@@ -321,59 +321,8 @@
             ]
           }
         },
-        "desktop.deepseek-v4.1-flash-1017:Maya-S-IQ2_XXS-xemaya": {
-          "name": "desktop.deepseek-v4.1-flash-1017:Maya-S-IQ2_XXS-xemaya",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
-          }
-        },
         "desktop.gemma4-pii-v2": {
           "name": "desktop.gemma4-pii-v2",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
-          }
-        },
-        "desktop.glm-5.3-flash:Maya-L-IQ3_S": {
-          "name": "desktop.glm-5.3-flash:Maya-L-IQ3_S",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
-          }
-        },
-        "desktop.glm-5.3-flash:Maya-S-v2-IQ2_XXS": {
-          "name": "desktop.glm-5.3-flash:Maya-S-v2-IQ2_XXS",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -449,6 +398,24 @@
         },
         "desktop.qwen3.8-flash-next:IQ3_S-b65-2b580": {
           "name": "desktop.qwen3.8-flash-next:IQ3_S-b65-2b580",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 131072,
+            "input": 114688,
+            "output": 16384
+          }
+        },
+        "desktop.qwen3.8-flash-next:Q5_K_L-swift-2gpu": {
+          "name": "desktop.qwen3.8-flash-next:Q5_K_L-swift-2gpu",
           "tool_call": true,
           "modalities": {
             "input": [
