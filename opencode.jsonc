@@ -297,6 +297,30 @@
             "output": 16384
           }
         },
+        "desktop.ace-music-v1-flash": {
+          "name": "desktop.ace-music-v1-flash",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
+        "desktop.ace-music-v1-flash-q8": {
+          "name": "desktop.ace-music-v1-flash-q8",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "desktop.ace-step": {
           "name": "desktop.ace-step",
           "tool_call": true,
@@ -908,6 +932,18 @@
         },
         "desktop.yue2-q8": {
           "name": "desktop.yue2-q8",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
+        "desktop2.ace-music-v1-flash": {
+          "name": "desktop2.ace-music-v1-flash",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -1597,6 +1633,57 @@
             "input": [
               "text",
               "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-b580-0": {
+          "name": "desktop2.qwen4-b580-0",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-b580-1": {
+          "name": "desktop2.qwen4-b580-1",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-b580-2": {
+          "name": "desktop2.qwen4-b580-2",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
             ],
             "output": [
               "text"
