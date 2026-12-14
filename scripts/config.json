@@ -15,6 +15,9 @@
       },
       "henryarchlinux.tailc63ae8.ts.net": {
         "ssh": "henry@henryarchlinux.tailc63ae8.ts.net"
+      },
+      "archmacbook.tailc63ae8.ts.net": {
+        "ssh": "archmacbook.tailc63ae8.ts.net"
       }
     }
   },
