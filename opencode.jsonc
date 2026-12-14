@@ -966,6 +966,18 @@
             ]
           }
         },
+        "desktop2.breeze-tts": {
+          "name": "desktop2.breeze-tts",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "desktop2.comfyui_auto": {
           "name": "desktop2.comfyui_auto",
           "tool_call": true,
@@ -1649,7 +1661,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1666,7 +1679,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1683,7 +1697,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
