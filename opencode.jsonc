@@ -333,18 +333,6 @@
             ]
           }
         },
-        "desktop.comfyui_auto": {
-          "name": "desktop.comfyui_auto",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          }
-        },
         "desktop.gemma4-pii-v2": {
           "name": "desktop.gemma4-pii-v2",
           "tool_call": true,
@@ -1732,6 +1720,98 @@
             "output": 16384
           }
         },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-0": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-0",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-1": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-1",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-2": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-2",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-all": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-b580-all",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-llamacpp": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-llamacpp",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.qwen4-b580-0": {
           "name": "desktop2.qwen4-b580-0",
           "tool_call": true,
@@ -1952,6 +2032,24 @@
             "output": [
               "text"
             ]
+          }
+        },
+        "fritz": {
+          "name": "fritz",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
           }
         },
         "go.beam-free": {
