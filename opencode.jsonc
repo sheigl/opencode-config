@@ -345,6 +345,42 @@
             ]
           }
         },
+        "desktop.deepseek-v4.1-flash-1214:UD-IQ3_S": {
+          "name": "desktop.deepseek-v4.1-flash-1214:UD-IQ3_S",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop.ds41-1214-iq3s": {
+          "name": "desktop.ds41-1214-iq3s",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
         "desktop.gemma4-pii-v2": {
           "name": "desktop.gemma4-pii-v2",
           "tool_call": true,
