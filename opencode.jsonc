@@ -1804,24 +1804,6 @@
             }
           }
         },
-        "desktop2.qwen3.8-flash-next-iq3_s": {
-          "name": "desktop2.qwen3.8-flash-next-iq3_s",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 8192,
-            "input": 1,
-            "output": 8192
-          }
-        },
         "desktop2.qwen3.8-flash-next-iq3_s-sycl": {
           "name": "desktop2.qwen3.8-flash-next-iq3_s-sycl",
           "tool_call": true,
@@ -1838,24 +1820,6 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          }
-        },
-        "desktop2.qwen3.8-flash-next:IQ3_S": {
-          "name": "desktop2.qwen3.8-flash-next:IQ3_S",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 8192,
-            "input": 1,
-            "output": 8192
           }
         },
         "desktop2.qwen3.8-flash-next:IQ3_S-b580x3": {
@@ -1876,24 +1840,6 @@
             "output": 16384
           }
         },
-        "desktop2.qwen3.8-flash-next:IQ3_S-cuda": {
-          "name": "desktop2.qwen3.8-flash-next:IQ3_S-cuda",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 8192,
-            "input": 1,
-            "output": 8192
-          }
-        },
         "desktop2.qwen3.8-flash-next:IQ3_S-sycl": {
           "name": "desktop2.qwen3.8-flash-next:IQ3_S-sycl",
           "tool_call": true,
@@ -1910,24 +1856,6 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          }
-        },
-        "desktop2.qwen38-flash-next-iq3s": {
-          "name": "desktop2.qwen38-flash-next-iq3s",
-          "tool_call": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 8192,
-            "input": 1,
-            "output": 8192
           }
         },
         "desktop2.qwen38-flash-next-iq3s-sycl": {
