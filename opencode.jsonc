@@ -1804,8 +1804,80 @@
             }
           }
         },
+        "desktop2.qwen3.8-flash-next-abliterated": {
+          "name": "desktop2.qwen3.8-flash-next-abliterated",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen3.8-flash-next-iq3_s-abliterated": {
+          "name": "desktop2.qwen3.8-flash-next-iq3_s-abliterated",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.qwen3.8-flash-next-iq3_s-sycl": {
           "name": "desktop2.qwen3.8-flash-next-iq3_s-sycl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen3.8-flash-next:IQ3_S-abliterated": {
+          "name": "desktop2.qwen3.8-flash-next:IQ3_S-abliterated",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen3.8-flash-next:IQ3_S-abliterated-b580x3": {
+          "name": "desktop2.qwen3.8-flash-next:IQ3_S-abliterated-b580x3",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -1842,6 +1914,24 @@
         },
         "desktop2.qwen3.8-flash-next:IQ3_S-sycl": {
           "name": "desktop2.qwen3.8-flash-next:IQ3_S-sycl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen38-flash-next-iq3s-abliterated": {
+          "name": "desktop2.qwen38-flash-next-iq3s-abliterated",
           "tool_call": true,
           "modalities": {
             "input": [
