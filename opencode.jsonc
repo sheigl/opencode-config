@@ -425,7 +425,6 @@
         "desktop.nemochonk": {
           "name": "desktop.nemochonk",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -438,26 +437,11 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
         "desktop.nemochonk-nano": {
           "name": "desktop.nemochonk-nano",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -470,26 +454,11 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
         "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL": {
           "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -502,20 +471,6 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
         "desktop.pii-systemone-v2": {
