@@ -365,26 +365,45 @@ def container_to_host(path: str, mounts: list[tuple[str, str]]) -> str:
     return host + path[len(container) :]
 
 
-def template_effort(template: str) -> tuple[bool, list[str] | None, bool]:
-    """What a chat template reveals: effort support, its values, and thinking.
+def template_effort(
+    template: str,
+) -> tuple[bool, list[str] | None, bool, str | None]:
+    """What a chat template reveals: effort support, values, thinking, default.
 
-    Returns (takes reasoning_effort, which values, emits thinking at all).
-    The third is separate because a template can gate thinking on
-    enable_thinking while taking no effort knob at all -- which is exactly
-    what strata serves, having no --reasoning flag to read.
+    Returns (takes reasoning_effort, which values, emits thinking, the effort
+    it applies when the caller names none). The thinking flag is separate
+    because a template can gate thinking on enable_thinking while taking no
+    effort knob at all -- which is exactly what strata serves, having no
+    --reasoning flag to read.
 
     Swift-1.5 Qwen3.8, for instance:
         reasoning_effort = reasoning_effort|default('xhigh')
         reasoning_effort not in ('xhigh', 'medium', 'low')
+
+    NemoChonk writes the same guard with a list and sets its default inline:
+        reasoning_effort not in ['low', 'high', 'max']
+        {%- set reasoning_effort = 'high' %}
     """
     thinks = "enable_thinking" in template or "reasoning_effort" in template
     if "reasoning_effort" not in template:
-        return False, None, thinks
-    m = re.search(r"reasoning_effort.{0,200}?not in \(([^)]*)\)", template, re.S)
+        return False, None, thinks, None
+    default = None
+    dm = re.search(
+        r"reasoning_effort\s*(?:\||=)\s*default\(\s*['\"]([a-z]+)['\"]\s*\)",
+        template,
+    )
+    if not dm:
+        dm = re.search(
+            r"set\s+reasoning_effort\s*=\s*['\"]([a-z]+)['\"]", template
+        )
+    if dm:
+        default = dm.group(1)
+    # the guard's brackets vary: a tuple, a list, or a set literal
+    m = re.search(r"reasoning_effort.{0,200}?not in [\(\[]([^\)\]]*)[\)\]]", template, re.S)
     if not m:
-        return True, None, True
+        return True, None, True, default
     values = re.findall(r"['\"]([a-z]+)['\"]", m.group(1))
-    return True, values or None, True
+    return True, values or None, True, default
 
 
 def strata_config_path(cmd: str) -> str | None:
@@ -462,13 +481,13 @@ def parse_llamaswap(text: str, machine: dict | None = None) -> dict:
     models = cfg.get("models") or {}
 
     # several models share one chat template; read each at most once per run
-    seen: dict[str, tuple[bool, list[str] | None, bool] | None] = {}
+    seen: dict[str, tuple[bool, list[str] | None, bool, str | None] | None] = {}
     # same for launcher scripts
     launchers: dict[str, str | None] = {}
 
     def template_caps(
         cmd: str, extra_paths: list[str] | None = None
-    ) -> tuple[bool, list[str] | None, bool] | None:
+    ) -> tuple[bool, list[str] | None, bool, str | None] | None:
         """Effort support from the served chat template, None when unknowable.
 
         Only ever adds capability: an unreadable template leaves the cmd-derived
@@ -524,10 +543,12 @@ def parse_llamaswap(text: str, machine: dict | None = None) -> dict:
 
         found = template_caps(cmd, strata_templates)
         if found:
-            supports, values, thinks = found
+            supports, values, thinks, default = found
             caps["effort"] = caps["effort"] or supports
             if values:
                 caps["effort_values"] = values
+            if default:
+                caps["effort_default"] = default
             # a template that emits thinking is proof the model reasons,
             # for engines that carry no --reasoning flag to read.
             if thinks and caps["reasoning"] is None:
@@ -626,6 +647,8 @@ def merge_caps(model_id: str, meta: dict, caps: dict | None, mach, overrides: di
             final["effort"] = caps["effort"]
         if "effort_values" not in override_keys and caps.get("effort_values"):
             final["effort_values"] = caps["effort_values"]
+        if "effort_default" not in override_keys and caps.get("effort_default"):
+            final["effort_default"] = caps["effort_default"]
         final["tool_call"] = not caps["embedding"]
         if caps["embedding"]:
             final["embedding"] = True
@@ -690,7 +713,12 @@ def build_model_entry(model_id: str, meta: dict, caps: dict, defaults: dict) -> 
     if caps.get("reasoning") and caps.get("effort"):
         # the chat template is the source of truth for which values it takes
         efforts = order_efforts(caps.get("effort_values") or list(DEFAULT_EFFORTS))
-        entry["options"] = {"reasoningEffort": "medium" if "medium" in efforts else efforts[0]}
+        # and which one it applies when the caller names none; only fall back
+        # to the old medium-or-first pick when the template didn't say.
+        default = caps.get("effort_default")
+        if default not in efforts:
+            default = "medium" if "medium" in efforts else efforts[0]
+        entry["options"] = {"reasoningEffort": default}
         entry["variants"] = {name: {"reasoningEffort": name} for name in efforts}
     return entry
 
