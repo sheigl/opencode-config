@@ -18,6 +18,9 @@
       },
       "archmacbook.tailc63ae8.ts.net": {
         "ssh": "archmacbook.tailc63ae8.ts.net"
+      },
+      "desktop3.tailc63ae8.ts.net": {
+        "ssh": "desktop3.tailc63ae8.ts.net"
       }
     }
   },
