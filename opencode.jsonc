@@ -427,7 +427,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -444,7 +445,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -461,7 +463,8 @@
           "tool_call": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1617,7 +1620,8 @@
           "reasoning": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1627,20 +1631,6 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
         "desktop2.nemochonk-nano": {
@@ -1649,7 +1639,8 @@
           "reasoning": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1659,29 +1650,16 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
-        "desktop2.nemochonk-nano-95b-a7b:Q4_K_M": {
-          "name": "desktop2.nemochonk-nano-95b-a7b:Q4_K_M",
+        "desktop2.nemochonk-nano-95b-a7b:UD-Q4_K_XL": {
+          "name": "desktop2.nemochonk-nano-95b-a7b:UD-Q4_K_XL",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1691,29 +1669,16 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
-        "desktop2.nemochonk-nano-95b-a7b:UD-Q8_K_XL": {
-          "name": "desktop2.nemochonk-nano-95b-a7b:UD-Q8_K_XL",
+        "desktop2.nemochonk-q4": {
+          "name": "desktop2.nemochonk-q4",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1723,29 +1688,16 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
-        "desktop2.nemochonk-q8": {
-          "name": "desktop2.nemochonk-q8",
+        "desktop2.nemochonk-ud-q4": {
+          "name": "desktop2.nemochonk-ud-q4",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
             "input": [
-              "text"
+              "text",
+              "image"
             ],
             "output": [
               "text"
@@ -1755,52 +1707,6 @@
             "context": 65536,
             "input": 49152,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
-          }
-        },
-        "desktop2.nemochonk-ud-q8": {
-          "name": "desktop2.nemochonk-ud-q8",
-          "tool_call": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 65536,
-            "input": 49152,
-            "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "high"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "max": {
-              "reasoningEffort": "max"
-            }
           }
         },
         "desktop2.omni-30b": {
