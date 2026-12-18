@@ -486,8 +486,8 @@
             }
           }
         },
-        "desktop.nemochonk-nano-95b-a7b:Q4_K_M": {
-          "name": "desktop.nemochonk-nano-95b-a7b:Q4_K_M",
+        "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL": {
+          "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -1654,6 +1654,102 @@
             "output": [
               "text"
             ]
+          }
+        },
+        "desktop2.nemochonk": {
+          "name": "desktop2.nemochonk",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "high"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
+          }
+        },
+        "desktop2.nemochonk-nano": {
+          "name": "desktop2.nemochonk-nano",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "high"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
+          }
+        },
+        "desktop2.nemochonk-nano-95b-a7b:Q4_K_M": {
+          "name": "desktop2.nemochonk-nano-95b-a7b:Q4_K_M",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "high"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
           }
         },
         "desktop2.omni-30b": {
