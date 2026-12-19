@@ -2871,6 +2871,24 @@
             "output": 16384
           }
         },
+        "fritz_ai": {
+          "name": "fritz_ai",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "go.beam-free": {
           "name": "go.beam-free",
           "tool_call": true,
