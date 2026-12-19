@@ -422,6 +422,196 @@
             ]
           }
         },
+        "desktop.muse-b65": {
+          "name": "desktop.muse-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-b70": {
+          "name": "desktop.muse-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b-b65": {
+          "name": "desktop.muse-glimmer-1.5-30b-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b-b70": {
+          "name": "desktop.muse-glimmer-1.5-30b-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b:q8_0-b65": {
+          "name": "desktop.muse-glimmer-1.5-30b:q8_0-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b:q8_0-b70": {
+          "name": "desktop.muse-glimmer-1.5-30b:q8_0-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-b65": {
+          "name": "desktop.muse-glimmer-1.5-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-b70": {
+          "name": "desktop.muse-glimmer-1.5-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-b65": {
+          "name": "desktop.muse-glimmer-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-b70": {
+          "name": "desktop.muse-glimmer-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "desktop.nemochonk": {
           "name": "desktop.nemochonk",
           "tool_call": true,
