@@ -2866,8 +2866,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -3208,8 +3208,8 @@
             ]
           }
         },
-        "oracle": {
-          "name": "oracle",
+        "nemochonk-nano": {
+          "name": "nemochonk-nano",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -3223,6 +3223,24 @@
           "limit": {
             "context": 262144,
             "input": 245760,
+            "output": 16384
+          }
+        },
+        "oracle": {
+          "name": "oracle",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
