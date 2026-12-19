@@ -270,13 +270,15 @@ def parse_flags(cmd: str) -> dict:
     # llama.cpp takes the LAST context flag; macros may set one that the
     # model cmd overrides with -c/--ctx-size later in the string.
     # vllm (bare or behind docker) uses --max-model-len instead of -c.
-    # strata uses --max-context.
+    # strata serve uses --max-context; the direct Strata engine binary
+    # (strata-nemochonk and friends) spells it --ctx.
     ctx_patterns = [
         re.compile(r"(?:^|\s)--ctx-size\s+(\d+)"),
         re.compile(r"(?:^|\s)--context-size\s+(\d+)"),
         re.compile(r"(?:^|\s)-c\s+(\d+)"),
         re.compile(r"(?:^|\s)--max-model-len\s+(\d+)"),
         re.compile(r"(?:^|\s)--max-context\s+(\d+)"),
+        re.compile(r"(?:^|\s)--ctx\s+(\d+)"),
     ]
     ctx = None
     for pattern in ctx_patterns:
