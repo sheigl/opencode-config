@@ -9,6 +9,24 @@
         "apiKey": "{env:LITELLM_API_KEY}"
       },
       "models": {
+        "Muse-Glimmer-1.5": {
+          "name": "Muse-Glimmer-1.5",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "cellar": {
           "name": "cellar",
           "tool_call": true,
