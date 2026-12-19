@@ -1,7 +1,7 @@
 ---
 description: "Qwen feature-correctness reviewer: checks requested behavior using the shared feature-quality-review skill."
 mode: subagent
-model: litellm/qwen
+model: litellm/qwen4
 permissions:
   - action: "*"
     resource: "*"

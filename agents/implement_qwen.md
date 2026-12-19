@@ -1,7 +1,7 @@
 ---
 description: "Qwen implementer: implements and tests one approved story using the shared story-implementation skill, with full tool access."
 mode: subagent
-model: litellm/qwen
+model: litellm/qwen4
 permissions:
   - action: "*"
     resource: "*"
