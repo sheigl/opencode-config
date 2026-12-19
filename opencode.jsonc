@@ -1614,6 +1614,101 @@
             ]
           }
         },
+        "desktop2.muse": {
+          "name": "desktop2.muse",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer": {
+          "name": "desktop2.muse-glimmer",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-1.5": {
+          "name": "desktop2.muse-glimmer-1.5",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-1.5-30b": {
+          "name": "desktop2.muse-glimmer-1.5-30b",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-1.5-30b:q8_0": {
+          "name": "desktop2.muse-glimmer-1.5-30b:q8_0",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "desktop2.nemochonk": {
           "name": "desktop2.nemochonk",
           "tool_call": true,
@@ -2458,6 +2553,96 @@
             "output": [
               "text"
             ]
+          }
+        },
+        "desktop3.lfm-vl": {
+          "name": "desktop3.lfm-vl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.lfm2.5-vl": {
+          "name": "desktop3.lfm2.5-vl",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.lfm2.5-vl-3b": {
+          "name": "desktop3.lfm2.5-vl-3b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.qwen2.5:0.5b": {
+          "name": "desktop3.qwen2.5:0.5b",
+          "tool_call": true,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.qwen2.5:0.5b-instruct": {
+          "name": "desktop3.qwen2.5:0.5b-instruct",
+          "tool_call": true,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
           }
         },
         "fritz": {
