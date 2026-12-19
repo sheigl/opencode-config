@@ -27,6 +27,24 @@
             "output": 16384
           }
         },
+        "buddy": {
+          "name": "buddy",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "cellar": {
           "name": "cellar",
           "tool_call": true,
@@ -2884,8 +2902,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
