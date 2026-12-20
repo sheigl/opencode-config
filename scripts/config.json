@@ -42,6 +42,12 @@
     },
     "desktop2.d1-3b": {
       "output": 8192
+    },
+    "desktop3.gemma-4-12b": {
+      "output": 8192
+    },
+    "desktop3.gemma-4:12b": {
+      "output": 8192
     }
   }
 }
