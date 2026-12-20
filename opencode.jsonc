@@ -40,8 +40,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 32768,
+            "input": 16384,
             "output": 16384
           }
         },
@@ -1854,8 +1854,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 409600,
+            "input": 393216,
             "output": 16384
           }
         },
@@ -1873,8 +1873,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 409600,
+            "input": 393216,
             "output": 16384
           }
         },
@@ -1892,8 +1892,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 409600,
+            "input": 393216,
             "output": 16384
           }
         },
@@ -1911,8 +1911,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 409600,
+            "input": 393216,
             "output": 16384
           }
         },
@@ -1930,8 +1930,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 409600,
+            "input": 393216,
             "output": 16384
           }
         },
@@ -2784,6 +2784,7 @@
         "desktop3.gemma-4-12b": {
           "name": "desktop3.gemma-4-12b",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2802,6 +2803,7 @@
         "desktop3.gemma-4-12b:Q4_K_XL": {
           "name": "desktop3.gemma-4-12b:Q4_K_XL",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2820,6 +2822,7 @@
         "desktop3.gemma-4-26b-a4b": {
           "name": "desktop3.gemma-4-26b-a4b",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2838,6 +2841,45 @@
         "desktop3.gemma-4-26b-a4b:Q4_K_XL": {
           "name": "desktop3.gemma-4-26b-a4b:Q4_K_XL",
           "tool_call": true,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.gemma-4-e4b": {
+          "name": "desktop3.gemma-4-e4b",
+          "tool_call": true,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.gemma-4-e4b:Q4_K_XL": {
+          "name": "desktop3.gemma-4-e4b:Q4_K_XL",
+          "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2856,6 +2898,7 @@
         "desktop3.gemma-4:12b": {
           "name": "desktop3.gemma-4:12b",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2874,6 +2917,26 @@
         "desktop3.gemma-4:26b": {
           "name": "desktop3.gemma-4:26b",
           "tool_call": true,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.gemma-4:E4B": {
+          "name": "desktop3.gemma-4:E4B",
+          "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text",
@@ -2946,6 +3009,7 @@
         "desktop3.qwen2.5:0.5b": {
           "name": "desktop3.qwen2.5:0.5b",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text"
@@ -2963,6 +3027,7 @@
         "desktop3.qwen2.5:0.5b-instruct": {
           "name": "desktop3.qwen2.5:0.5b-instruct",
           "tool_call": true,
+          "reasoning": false,
           "modalities": {
             "input": [
               "text"
@@ -3456,6 +3521,24 @@
             "output": [
               "text"
             ]
+          }
+        },
+        "kids_ai": {
+          "name": "kids_ai",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
           }
         },
         "nemochonk-nano": {
