@@ -2781,6 +2781,42 @@
             ]
           }
         },
+        "desktop3.gemma-4-12b": {
+          "name": "desktop3.gemma-4-12b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.gemma-4-12b:Q4_K_XL": {
+          "name": "desktop3.gemma-4-12b:Q4_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
         "desktop3.gemma-4-26b-a4b": {
           "name": "desktop3.gemma-4-26b-a4b",
           "tool_call": true,
@@ -2801,6 +2837,24 @@
         },
         "desktop3.gemma-4-26b-a4b:Q4_K_XL": {
           "name": "desktop3.gemma-4-26b-a4b:Q4_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.gemma-4:12b": {
+          "name": "desktop3.gemma-4:12b",
           "tool_call": true,
           "modalities": {
             "input": [
