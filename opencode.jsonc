@@ -2795,8 +2795,8 @@
           },
           "limit": {
             "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "input": 24576,
+            "output": 8192
           }
         },
         "desktop3.gemma-4-12b:Q4_K_XL": {
@@ -2813,8 +2813,8 @@
           },
           "limit": {
             "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "input": 24576,
+            "output": 8192
           }
         },
         "desktop3.gemma-4-26b-a4b": {
@@ -2867,8 +2867,8 @@
           },
           "limit": {
             "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "input": 24576,
+            "output": 8192
           }
         },
         "desktop3.gemma-4:26b": {
