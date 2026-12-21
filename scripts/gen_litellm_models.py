@@ -286,7 +286,19 @@ def parse_flags(cmd: str) -> dict:
         if m is not None and (ctx is None or m.end() >= ctx.end()):
             ctx = m
     if ctx:
-        caps["context"] = int(ctx.group(1))
+        # llama.cpp splits --ctx-size across --parallel/-np slots: with N slots
+        # each request gets ctx/N tokens. Capabilities blocks report the
+        # per-slot window, so divide to keep the catalog in per-request terms.
+        parallel = None
+        for pattern in (
+            re.compile(r"(?:^|\s)--parallel\s+(\d+)"),
+            re.compile(r"(?:^|\s)-np\s+(\d+)"),
+        ):
+            m = last_match(pattern)
+            if m is not None and (parallel is None or m.end() >= parallel.end()):
+                parallel = m
+        slots = int(parallel.group(1)) if parallel else 1
+        caps["context"] = max(1, int(ctx.group(1)) // max(1, slots))
 
     # llama.cpp accepts --embeddings (the flag the embedding entries use) as
     # well as --embedding; matching only the singular let an embedding model
@@ -702,9 +714,13 @@ def build_model_entry(model_id: str, meta: dict, caps: dict, defaults: dict) -> 
         # window (200000 for the qwen3.8 entries). Clamping that to the context
         # left input at 1 token, which made OpenCode compact on the first turn.
         # An output budget that eats the whole window is not a budget: fall back
-        # to defaults.max_output, then clamp.
+        # to half the window (capped by defaults.max_output) so there is input
+        # room left for small-context models too.
         if int(output) >= int(context):
-            output = int(defaults.get("max_output") or 8192)
+            output = min(
+                int(defaults.get("max_output") or 8192),
+                max(1, int(context) // 2),
+            )
         output = min(int(output), int(context))
         entry["limit"] = {
             "context": int(context),
