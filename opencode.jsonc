@@ -429,9 +429,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop.heartmula": {
@@ -786,9 +786,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop.pii-systemone-v2:q8": {
@@ -803,9 +803,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop.qwen3.8-flash-next:IQ3_S-b65-2b580": {
@@ -1742,9 +1742,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.gemma4-pii-q5": {
@@ -1759,9 +1759,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.granite-4.1-3b": {
@@ -1926,8 +1926,8 @@
             ]
           },
           "limit": {
-            "context": 409600,
-            "input": 393216,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -1945,8 +1945,8 @@
             ]
           },
           "limit": {
-            "context": 409600,
-            "input": 393216,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -1964,8 +1964,8 @@
             ]
           },
           "limit": {
-            "context": 409600,
-            "input": 393216,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -1983,8 +1983,8 @@
             ]
           },
           "limit": {
-            "context": 409600,
-            "input": 393216,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -2002,8 +2002,8 @@
             ]
           },
           "limit": {
-            "context": 409600,
-            "input": 393216,
+            "context": 204800,
+            "input": 188416,
             "output": 16384
           }
         },
@@ -2159,9 +2159,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.pii-systemone-gemma4:e2b": {
@@ -2176,9 +2176,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.pii-systemone-gemma4:e2b-q8": {
@@ -2193,9 +2193,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.pii-systemone-q5": {
@@ -2210,9 +2210,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.pii-systemone-q8": {
@@ -2227,9 +2227,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 8192,
+            "input": 4096,
+            "output": 4096
           }
         },
         "desktop2.qwen3-omni": {
@@ -2974,8 +2974,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
@@ -2993,8 +2993,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
@@ -3050,8 +3050,8 @@
             ]
           },
           "limit": {
-            "context": 262144,
-            "input": 245760,
+            "context": 131072,
+            "input": 114688,
             "output": 16384
           }
         },
