@@ -40,8 +40,8 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -666,6 +666,42 @@
             "output": 16384
           }
         },
+        "desktop.nemochonk-b65": {
+          "name": "desktop.nemochonk-b65",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.nemochonk-b70": {
+          "name": "desktop.nemochonk-b70",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.nemochonk-nano": {
           "name": "desktop.nemochonk-nano",
           "tool_call": true,
@@ -686,6 +722,42 @@
         },
         "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL": {
           "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b65": {
+          "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b65",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b70": {
+          "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b70",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -1938,7 +2010,6 @@
         "desktop2.nemochonk": {
           "name": "desktop2.nemochonk",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -1956,7 +2027,6 @@
         "desktop2.nemochonk-nano": {
           "name": "desktop2.nemochonk-nano",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -1974,7 +2044,6 @@
         "desktop2.nemochonk-nano-95b-a7b:UD-Q4_K_XL": {
           "name": "desktop2.nemochonk-nano-95b-a7b:UD-Q4_K_XL",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -1986,13 +2055,30 @@
           "limit": {
             "context": 131072,
             "input": 114688,
+            "output": 16384
+          }
+        },
+        "desktop2.nemochonk-nano-95b-a7b:UD-Q8_K_XL": {
+          "name": "desktop2.nemochonk-nano-95b-a7b:UD-Q8_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
             "output": 16384
           }
         },
         "desktop2.nemochonk-q4": {
           "name": "desktop2.nemochonk-q4",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -2007,10 +2093,27 @@
             "output": 16384
           }
         },
+        "desktop2.nemochonk-q8": {
+          "name": "desktop2.nemochonk-q8",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          }
+        },
         "desktop2.nemochonk-ud-q4": {
           "name": "desktop2.nemochonk-ud-q4",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -2871,8 +2974,8 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2890,8 +2993,8 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2947,8 +3050,8 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -3536,8 +3639,8 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -3785,11 +3888,6 @@
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 204800,
-            "input": 188416,
-            "output": 16384
           }
         }
       }
