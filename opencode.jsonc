@@ -3747,8 +3747,26 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          }
+        },
+        "researcher_group": {
+          "name": "researcher_group",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
             "output": 16384
           }
         },
