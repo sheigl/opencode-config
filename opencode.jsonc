@@ -2887,7 +2887,7 @@
         "desktop3.gemma-4-12b": {
           "name": "desktop3.gemma-4-12b",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -2906,7 +2906,7 @@
         "desktop3.gemma-4-12b:Q4_K_XL": {
           "name": "desktop3.gemma-4-12b:Q4_K_XL",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -2925,7 +2925,7 @@
         "desktop3.gemma-4-26b-a4b": {
           "name": "desktop3.gemma-4-26b-a4b",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -2944,7 +2944,7 @@
         "desktop3.gemma-4-26b-a4b:Q4_K_XL": {
           "name": "desktop3.gemma-4-26b-a4b:Q4_K_XL",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -2963,7 +2963,7 @@
         "desktop3.gemma-4-e4b": {
           "name": "desktop3.gemma-4-e4b",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -2982,7 +2982,7 @@
         "desktop3.gemma-4-e4b:Q4_K_XL": {
           "name": "desktop3.gemma-4-e4b:Q4_K_XL",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3001,7 +3001,7 @@
         "desktop3.gemma-4:12b": {
           "name": "desktop3.gemma-4:12b",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3020,7 +3020,7 @@
         "desktop3.gemma-4:26b": {
           "name": "desktop3.gemma-4:26b",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3039,7 +3039,7 @@
         "desktop3.gemma-4:E4B": {
           "name": "desktop3.gemma-4:E4B",
           "tool_call": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
