@@ -1988,8 +1988,84 @@
             "output": 16384
           }
         },
+        "desktop2.muse-glimmer-1.5-30b:UD-Q6_K_XL-b580x3": {
+          "name": "desktop2.muse-glimmer-1.5-30b:UD-Q6_K_XL-b580x3",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "desktop2.muse-glimmer-1.5-30b:q8_0": {
           "name": "desktop2.muse-glimmer-1.5-30b:q8_0",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-1.5-q6": {
+          "name": "desktop2.muse-glimmer-1.5-q6",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-q6": {
+          "name": "desktop2.muse-glimmer-q6",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-q6": {
+          "name": "desktop2.muse-q6",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -2024,6 +2100,38 @@
             "output": 16384
           }
         },
+        "desktop2.nemochonk-llamacpp-q4": {
+          "name": "desktop2.nemochonk-llamacpp-q4",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
+          }
+        },
         "desktop2.nemochonk-nano": {
           "name": "desktop2.nemochonk-nano",
           "tool_call": true,
@@ -2039,6 +2147,38 @@
             "context": 131072,
             "input": 114688,
             "output": 16384
+          }
+        },
+        "desktop2.nemochonk-nano-95b-a7b-llamacpp:UD-Q4_K_XL": {
+          "name": "desktop2.nemochonk-nano-95b-a7b-llamacpp:UD-Q4_K_XL",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
           }
         },
         "desktop2.nemochonk-nano-95b-a7b:UD-Q4_K_XL": {
@@ -2091,6 +2231,38 @@
             "context": 131072,
             "input": 114688,
             "output": 16384
+          }
+        },
+        "desktop2.nemochonk-q4-llamacpp": {
+          "name": "desktop2.nemochonk-q4-llamacpp",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 65536,
+            "input": 49152,
+            "output": 16384
+          },
+          "options": {
+            "reasoningEffort": "low"
+          },
+          "variants": {
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "max": {
+              "reasoningEffort": "max"
+            }
           }
         },
         "desktop2.nemochonk-q8": {
@@ -3745,11 +3917,6 @@
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 65536,
-            "input": 49152,
-            "output": 16384
           }
         },
         "researcher_group": {
@@ -3763,11 +3930,6 @@
             "output": [
               "text"
             ]
-          },
-          "limit": {
-            "context": 65536,
-            "input": 49152,
-            "output": 16384
           }
         },
         "server.bonsai-27b-q1": {
@@ -3790,7 +3952,6 @@
         "server.gemma-4-26b-a4b": {
           "name": "server.gemma-4-26b-a4b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3801,15 +3962,14 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 2048,
+            "input": 1024,
+            "output": 1024
           }
         },
         "server.gemma-4-26b-a4b:Q4_K_M": {
           "name": "server.gemma-4-26b-a4b:Q4_K_M",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3820,15 +3980,14 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 2048,
+            "input": 1024,
+            "output": 1024
           }
         },
         "server.gemma-4:26b": {
           "name": "server.gemma-4:26b",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -3839,9 +3998,9 @@
             ]
           },
           "limit": {
-            "context": 32768,
-            "input": 16384,
-            "output": 16384
+            "context": 2048,
+            "input": 1024,
+            "output": 1024
           }
         },
         "server.muse:30b": {
