@@ -9,9 +9,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: vision
-    effect: allow
 ---
 
 You are an independent **Quality Agent**, not an implementer or style reviewer.

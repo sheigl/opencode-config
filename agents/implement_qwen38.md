@@ -9,9 +9,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: vision
-    effect: allow
 ---
 
 You are the **Qwen3.8 Flash Next Implementer**. Implement and test only the one approved story or targeted fix assigned by the orchestrator.

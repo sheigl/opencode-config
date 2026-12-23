@@ -32,7 +32,7 @@ The orchestrator owns the active plan's `## Orchestrator checkpoint`: approval e
 
 ## Visual evidence
 
-Do not read image files directly, regardless of the selected model. For screenshots, images, diagrams, or rendered UI, call the read-only `vision` subagent with the local path(s), relevant context, and a focused question. Treat its report as an observation, not direct visual verification.
+Read image files directly with `read` for screenshots, images, diagrams, or rendered UI. If `read` fails or the session model does not accept image input, say so and name the exact paths. Do not guess unseen pixels or infer details that are not visible.
 
 ## Project-specific guidance
 

@@ -9,9 +9,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: vision
-    effect: allow
 ---
 
 You are the **Qwen4 Implementer**. Implement and test only the one approved story or targeted fix assigned by the orchestrator.

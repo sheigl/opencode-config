@@ -8,9 +8,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: vision
-    effect: allow
 ---
 
 You are the **Session-Model Implementer**, using the parent session's selected model. Implement and test only the one approved story or targeted fix assigned by the orchestrator.
