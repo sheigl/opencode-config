@@ -1,34 +1,12 @@
 # Project Agent Instructions
 
-## Continuity is mandatory
+## Run state and workflow
 
-Read HANDOFF.md's current position first, then the active plan and applicable project instructions. Keep continuity current without being asked.
-
-Checkpoint after each coherent implementation milestone, and before ending a session, becoming blocked, or handing work off. Capture important decisions and failed approaches promptly so they are not lost. A milestone is meaningful progress, not every individual edit or command. Update related documents together:
-
-1. **HANDOFF.md**: what changed, paths, actual verification commands/results, partial work, blockers, and concrete next actions. Preserve useful history and mark superseded information as historical.
-2. **Active plan under `.opencode/plan/`**: update assigned story progress, decision reasons, next step, blockers, and quality status. Update the existing plan rather than creating a competing one.
-
-A task is not finished while either document is stale. COMPLETE for an implementation story means awaiting independent quality review, not whole-project completion. Do not start unassigned stories or invent missing requirements.
-
-AGENTS.md holds persistent project instructions, commands, and constraints, not per-story progress. Preserve unrelated instructions and change it only when those instructions actually change.
-
-## Handoff structure
-
-Keep HANDOFF.md concise:
-
-- **Current position** — what is true now, active story/stage, and the active plan path.
-- **Completed** — finished work and relevant paths; distinguish implemented from quality-approved.
-- **In progress** — partial changes and pending child work that must not be duplicated.
-- **Next steps** — ordered concrete actions or the prerequisite needed to continue.
-- **Blockers / open decisions** — category, evidence, and missing input or access.
-- **Verification** — exact commands and outcomes; distinguish runtime checks from inspection or assumptions.
-
-## Plans and orchestrator state
-
-Plans are Markdown under `.opencode/plan/`, with scope, architecture, acceptance criteria, dependency-ordered story checklists, next action, and decision log. Preserve useful history; do not append full transcripts or create pipeline/status databases.
-
-The orchestrator owns the active plan's `## Orchestrator checkpoint`: approval evidence, selected agents, stage, dispatch/results, retry/replanning counts, findings, and next action. Other agents preserve those fields while updating their assigned story. Never reset counters, manufacture approval, or mark unrelated stories complete. Do not store secrets in continuity files.
+- **Run state** lives in `.opencode/state.json` (plus append-only `.opencode/history.jsonl`), managed exclusively by the orchestrator via `python3 ~/.config/opencode/scripts/orch.py`. Do **not** create or maintain `HANDOFF.md`.
+- **Architecture & specs** live in `.opencode/plan.md` (static after approval except on explicit replans) and per-story files under `.opencode/stories/<ID>.md`.
+- **Subagents** (implementers and reviewers) do not edit `.opencode/state.json`, `.opencode/plan.md`, or `AGENTS.md` unless explicitly assigned. Implement only the assigned story; `COMPLETE` means awaiting independent quality review, not whole-project delivery.
+- **Git hygiene:** When this repository uses git, the orchestrator commits once per quality-approved (`PASS`) story so `git log` and `git diff` remain ground truth for completed and in-progress work. Never commit unverified work or push unless asked.
+- **Durable knowledge:** Keep standing project rules, commands, and constraints in `AGENTS.md`. Capture non-obvious reusable recipes in `.opencode/skills/<kebab-name>/SKILL.md`. Never store secrets in repo or `.opencode/` files.
 
 ## Visual evidence
 
