@@ -3966,6 +3966,24 @@
             "output": 16384
           }
         },
+        "pool": {
+          "name": "pool",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 204800,
+            "input": 188416,
+            "output": 16384
+          }
+        },
         "qwen3.8-flash-next": {
           "name": "qwen3.8-flash-next",
           "tool_call": true,
