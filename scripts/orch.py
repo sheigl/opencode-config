@@ -147,8 +147,8 @@ def cmd_init(args: argparse.Namespace) -> None:
             "evidence": None,
         },
         "agents": {
-            "implementer": args.implementer or "implement_session",
-            "reviewer": args.reviewer or "quality_session",
+            "implementer": args.implementer or "implement_muse",
+            "reviewer": args.reviewer or "quality_nemochonk",
         },
         "stage": "planning",
         "active_story": None,
@@ -439,8 +439,8 @@ def build_parser() -> argparse.ArgumentParser:
 
     sp = sub.add_parser("init", help="Initialize .opencode/state.json")
     sp.add_argument("--plan", default=".opencode/plan.md")
-    sp.add_argument("--implementer", default="implement_session")
-    sp.add_argument("--reviewer", default="quality_session")
+    sp.add_argument("--implementer", default="implement_muse")
+    sp.add_argument("--reviewer", default="quality_nemochonk")
     sp.add_argument("--stories", help="Comma-separated initial story IDs")
     sp.add_argument("--force", action="store_true")
     sp.set_defaults(func=cmd_init)

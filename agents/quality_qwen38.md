@@ -6,6 +6,12 @@ permissions:
   - action: "*"
     resource: "*"
     effect: allow
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: write
+    resource: "*"
+    effect: deny
   - action: subagent
     resource: "*"
     effect: deny
