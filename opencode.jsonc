@@ -22,8 +22,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2116,8 +2116,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2154,8 +2154,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2173,8 +2173,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -2192,8 +2192,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -3444,8 +3444,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -3961,8 +3961,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -3979,8 +3979,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
