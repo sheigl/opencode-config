@@ -472,8 +472,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -491,8 +491,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -510,8 +510,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -529,13 +529,13 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
-        "desktop.muse-glimmer-1.5-30b:q8_0-b65": {
-          "name": "desktop.muse-glimmer-1.5-30b:q8_0-b65",
+        "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b65": {
+          "name": "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b65",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -548,13 +548,13 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
-        "desktop.muse-glimmer-1.5-30b:q8_0-b70": {
-          "name": "desktop.muse-glimmer-1.5-30b:q8_0-b70",
+        "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b70": {
+          "name": "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b70",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -567,8 +567,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -586,8 +586,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -605,8 +605,46 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-q6-b65": {
+          "name": "desktop.muse-glimmer-1.5-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-q6-b70": {
+          "name": "desktop.muse-glimmer-1.5-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -624,8 +662,8 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
@@ -643,8 +681,84 @@
             ]
           },
           "limit": {
-            "context": 204800,
-            "input": 188416,
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-q6-b65": {
+          "name": "desktop.muse-glimmer-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-q6-b70": {
+          "name": "desktop.muse-glimmer-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-q6-b65": {
+          "name": "desktop.muse-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-q6-b70": {
+          "name": "desktop.muse-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
             "output": 16384
           }
         },
