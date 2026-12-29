@@ -534,6 +534,82 @@
             "output": 16384
           }
         },
+        "desktop.muse-glimmer-1.5-30b-unbound-b65": {
+          "name": "desktop.muse-glimmer-1.5-30b-unbound-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b-unbound-b70": {
+          "name": "desktop.muse-glimmer-1.5-30b-unbound-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b-unbound:Q6_K-b65": {
+          "name": "desktop.muse-glimmer-1.5-30b-unbound:Q6_K-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-30b-unbound:Q6_K-b70": {
+          "name": "desktop.muse-glimmer-1.5-30b-unbound:Q6_K-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b65": {
           "name": "desktop.muse-glimmer-1.5-30b:UD-Q6_K_XL-b65",
           "tool_call": true,
@@ -648,6 +724,82 @@
             "output": 16384
           }
         },
+        "desktop.muse-glimmer-1.5-unbound-b65": {
+          "name": "desktop.muse-glimmer-1.5-unbound-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-unbound-b70": {
+          "name": "desktop.muse-glimmer-1.5-unbound-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-unbound-q6-b65": {
+          "name": "desktop.muse-glimmer-1.5-unbound-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-1.5-unbound-q6-b70": {
+          "name": "desktop.muse-glimmer-1.5-unbound-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.muse-glimmer-b65": {
           "name": "desktop.muse-glimmer-b65",
           "tool_call": true,
@@ -724,6 +876,82 @@
             "output": 16384
           }
         },
+        "desktop.muse-glimmer-unbound-b65": {
+          "name": "desktop.muse-glimmer-unbound-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-unbound-b70": {
+          "name": "desktop.muse-glimmer-unbound-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-unbound-q6-b65": {
+          "name": "desktop.muse-glimmer-unbound-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-glimmer-unbound-q6-b70": {
+          "name": "desktop.muse-glimmer-unbound-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.muse-q6-b65": {
           "name": "desktop.muse-q6-b65",
           "tool_call": true,
@@ -745,6 +973,82 @@
         },
         "desktop.muse-q6-b70": {
           "name": "desktop.muse-q6-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-unbound-b65": {
+          "name": "desktop.muse-unbound-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-unbound-b70": {
+          "name": "desktop.muse-unbound-b70",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-unbound-q6-b65": {
+          "name": "desktop.muse-unbound-q6-b65",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.muse-unbound-q6-b70": {
+          "name": "desktop.muse-unbound-q6-b70",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -801,7 +1105,6 @@
         "desktop.nemochonk-b65": {
           "name": "desktop.nemochonk-b65",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -815,26 +1118,11 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop.nemochonk-b70": {
           "name": "desktop.nemochonk-b70",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -848,20 +1136,6 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop.nemochonk-nano": {
@@ -921,7 +1195,6 @@
         "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b65": {
           "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b65",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -935,26 +1208,11 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b70": {
           "name": "desktop.nemochonk-nano-95b-a7b:UD-Q8_K_XL-b70",
           "tool_call": true,
-          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -968,20 +1226,6 @@
             "context": 262144,
             "input": 245760,
             "output": 16384
-          },
-          "options": {
-            "reasoningEffort": "medium"
-          },
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "medium": {
-              "reasoningEffort": "medium"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
           }
         },
         "desktop.nemochonk-replicas": {
@@ -4163,6 +4407,11 @@
             "output": [
               "text"
             ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
           }
         },
         "researcher_group": {
@@ -4176,6 +4425,11 @@
             "output": [
               "text"
             ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
           }
         },
         "server.bonsai-27b-q1": {
@@ -4311,6 +4565,11 @@
             "output": [
               "text"
             ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
           }
         }
       }
