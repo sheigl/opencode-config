@@ -446,6 +446,150 @@
             ]
           }
         },
+        "desktop.inkling": {
+          "name": "desktop.inkling",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-2-mini": {
+          "name": "desktop.inkling-2-mini",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-2-mini-b65": {
+          "name": "desktop.inkling-2-mini-b65",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-2-mini-b70": {
+          "name": "desktop.inkling-2-mini-b70",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-2-mini:UD-Q8_K_XL-b65": {
+          "name": "desktop.inkling-2-mini:UD-Q8_K_XL-b65",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-2-mini:UD-Q8_K_XL-b70": {
+          "name": "desktop.inkling-2-mini:UD-Q8_K_XL-b70",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-b65": {
+          "name": "desktop.inkling-b65",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop.inkling-b70": {
+          "name": "desktop.inkling-b70",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop.minimax-music3": {
           "name": "desktop.minimax-music3",
           "tool_call": true,
@@ -2460,6 +2604,25 @@
             "output": 16384
           }
         },
+        "desktop2.muse-glimmer-1.5-30b-unbound:Q6_K-b580x3": {
+          "name": "desktop2.muse-glimmer-1.5-30b-unbound:Q6_K-b580x3",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.muse-glimmer-1.5-30b:UD-Q6_K_XL-b580x3": {
           "name": "desktop2.muse-glimmer-1.5-30b:UD-Q6_K_XL-b580x3",
           "tool_call": true,
@@ -2517,6 +2680,44 @@
             "output": 16384
           }
         },
+        "desktop2.muse-glimmer-1.5-unbound": {
+          "name": "desktop2.muse-glimmer-1.5-unbound",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-glimmer-1.5-unbound-q6": {
+          "name": "desktop2.muse-glimmer-1.5-unbound-q6",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.muse-glimmer-q6": {
           "name": "desktop2.muse-glimmer-q6",
           "tool_call": true,
@@ -2536,8 +2737,65 @@
             "output": 16384
           }
         },
+        "desktop2.muse-glimmer-unbound-q6": {
+          "name": "desktop2.muse-glimmer-unbound-q6",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.muse-q6": {
           "name": "desktop2.muse-q6",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-unbound": {
+          "name": "desktop2.muse-unbound",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.muse-unbound-q6": {
+          "name": "desktop2.muse-unbound-q6",
           "tool_call": true,
           "reasoning": true,
           "modalities": {
@@ -3196,6 +3454,24 @@
             "output": 16384
           }
         },
+        "desktop2.qwen4-35b-a3b-q6-b580x3": {
+          "name": "desktop2.qwen4-35b-a3b-q6-b580x3",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.qwen4-35b-a3b-ud-q6_k_xl": {
           "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl",
           "tool_call": true,
@@ -3306,6 +3582,24 @@
             "output": 16384
           }
         },
+        "desktop2.qwen4-35b-a3b-ud-q6_k_xl-xemaya-b580x3": {
+          "name": "desktop2.qwen4-35b-a3b-ud-q6_k_xl-xemaya-b580x3",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
         "desktop2.qwen4-b580-0": {
           "name": "desktop2.qwen4-b580-0",
           "tool_call": true,
@@ -3362,6 +3656,24 @@
         },
         "desktop2.qwen4-q6": {
           "name": "desktop2.qwen4-q6",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 262144,
+            "input": 245760,
+            "output": 16384
+          }
+        },
+        "desktop2.qwen4-q6-xemaya-b580x3": {
+          "name": "desktop2.qwen4-q6-xemaya-b580x3",
           "tool_call": true,
           "modalities": {
             "input": [
@@ -3775,6 +4087,108 @@
           "name": "desktop3.qwen2.5:0.5b-instruct",
           "tool_call": true,
           "reasoning": false,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-gemma-4-26b-a4b": {
+          "name": "desktop3.strata-gemma-4-26b-a4b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-gemma-4-26b-a4b:Q4_K_XL": {
+          "name": "desktop3.strata-gemma-4-26b-a4b:Q4_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-gemma-4:26b": {
+          "name": "desktop3.strata-gemma-4:26b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-qwen4-35b-a3b": {
+          "name": "desktop3.strata-qwen4-35b-a3b",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-qwen4-35b-a3b:Q4_K_XL": {
+          "name": "desktop3.strata-qwen4-35b-a3b:Q4_K_XL",
+          "tool_call": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "input": 16384,
+            "output": 16384
+          }
+        },
+        "desktop3.strata-qwen4:35b": {
+          "name": "desktop3.strata-qwen4:35b",
+          "tool_call": true,
           "modalities": {
             "input": [
               "text"
