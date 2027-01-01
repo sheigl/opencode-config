@@ -48,6 +48,30 @@
     },
     "desktop3.gemma-4:12b": {
       "output": 8192
+    },
+    "desktop.inkling": {
+      "output": 32768
+    },
+    "desktop.inkling-2-mini": {
+      "output": 32768
+    },
+    "desktop.inkling-2-mini:UD-Q8_K_XL-b65": {
+      "output": 32768
+    },
+    "desktop.inkling-2-mini:UD-Q8_K_XL-b70": {
+      "output": 32768
+    },
+    "desktop.inkling-2-mini-b65": {
+      "output": 32768
+    },
+    "desktop.inkling-2-mini-b70": {
+      "output": 32768
+    },
+    "desktop.inkling-b65": {
+      "output": 32768
+    },
+    "desktop.inkling-b70": {
+      "output": 32768
     }
   }
 }
