@@ -460,8 +460,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-2-mini": {
@@ -478,8 +478,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-2-mini-b65": {
@@ -496,8 +496,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-2-mini-b70": {
@@ -514,8 +514,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-2-mini:UD-Q8_K_XL-b65": {
@@ -532,8 +532,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-2-mini:UD-Q8_K_XL-b70": {
@@ -550,8 +550,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-b65": {
@@ -568,8 +568,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.inkling-b70": {
@@ -586,8 +586,8 @@
           },
           "limit": {
             "context": 262144,
-            "input": 245760,
-            "output": 16384
+            "input": 229376,
+            "output": 32768
           }
         },
         "desktop.minimax-music3": {
